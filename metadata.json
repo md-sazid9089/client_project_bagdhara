@@ -1,0 +1,6 @@
+{
+  "name": "Bagdhara — Official Band & Merch Store",
+  "description": "Official website for Bagdhara featuring discography with audio previews, interactive tour venue maps, looping stage reels, fan photo gallery, and official merchandise store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
